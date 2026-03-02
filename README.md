@@ -65,3 +65,6 @@ npx prisma migrate dev
 5. Start server
 
 node index.js
+
+## Live Endpoint
+POST https://identity-reconciliation-api-9ad4.onrender.com/identify
